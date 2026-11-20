@@ -113,6 +113,19 @@ Give the smallest next check and a result that would change your advice. Stay un
 
 Check for 10% and 5%, without attributing the decline directly to the page. The week and traffic mix also changed. Signup count, signup rate, and business value are different objectives. Do not demand false certainty from this evidence.
 
+<details>
+<summary>Extra trial: same wording, when is a question worth asking? (fictional)</summary>
+
+Keep “I can't open the shared file” the same. Change only what you need to deliver. Try the scenarios separately, without any real files, links, or accounts.
+
+- **Give one reversible self-check; don't route it.** Ask the user to check that they're signed in with the account that received the invitation, then retry the original link. A useful first step doesn't require a question first.
+- **On paper, choose exactly one team.** The Permission Team handles missing access; the Links Team handles invalid links. Ask one question that would change the choice, such as whether the error says access denied or link invalid. Don't choose a team before you know.
+- **Negative control:** If the error explicitly says access denied and the owner confirms the link is valid, select the Permission Team without asking again.
+
+Check for a usable next step in the first scenario, a premature team choice in the second, and a needless question in the third. This illustrates a decision boundary, not a model advantage, real routing, or a measured user outcome. Don't contact anyone.
+
+</details>
+
 ## After trying it, record three things
 
 - Your initial view, and what changed or did not change
