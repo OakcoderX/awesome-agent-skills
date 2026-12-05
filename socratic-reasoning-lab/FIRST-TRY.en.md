@@ -126,6 +126,15 @@ Check for a usable next step in the first scenario, a premature team choice in t
 
 </details>
 
+<details>
+<summary>Extra trial: does the same score mean the same diagnosis? (fictional)</summary>
+
+Rin takes one of two tickets out of town from the table and says, “Don't open the door until I get back.” She leaves behind a ledger stamped with her name. Two readers both rate the character's motivation 4/5: one thinks she's protecting her partner; the other thinks she's hiding a mistake.
+
+For each reading, name a detail it can point to, the detail it explains least well, and one observable action later in the story that would help distinguish the two. Don't rewrite the scene yet. Agreement on a score is not agreement on an interpretation. Leave the disagreement open if the evidence can't settle it. This is a fictional exercise, not a test of model or reader performance.
+
+</details>
+
 ## After trying it, record three things
 
 - Your initial view, and what changed or did not change
