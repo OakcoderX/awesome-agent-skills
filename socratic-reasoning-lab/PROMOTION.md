@@ -34,6 +34,15 @@ Link to the [Chinese first try](https://github.com/OakcoderX/awesome-agent-skill
 
 Bring a question that feels unresolved and write down your initial understanding before using the skill. Afterwards, record any assumption or issue you had overlooked and how you could test it. Keep no-change and misleading cases too. Do not post private source material.
 
+### A five-minute check for trial readers / 五分钟试用回执
+
+- **中文：**先用一句话记下「我现在会怎么决定、为什么」。用原例或完全虚构的材料对比同一个模型、两个新会话：一个不加载 Skill，一个加载本分支的同一固定版本。保持输入和篇幅一致，先把两份回答标作 A/B，不看名称，再记录三件事：它有没有指出一个你此前没看见的假设？证据能否在输入里找到？下一步能否区分两种解释？也允许写「都没有帮助」或「其中一份编造了事实」。不必发原稿或对话全文。
+- **English:** Write down your current decision and why. In two fresh chats with the same model, use the same fictional input and length limit, once without the skill and once with a pinned version. Compare anonymous outputs A/B before revealing which is which. Record whether either surfaced a new assumption, grounded it in the input, and proposed a check that could distinguish two explanations. “No useful difference” and “introduced an unsupported fact” are valid results. Share only the three observations, not your original material or full conversations.
+
+Optional form / 可复制：`Before / 原判断: … | New assumption / 新假设: A / B / both / neither | Evidence anchor / 证据: … | Next check / 下一步: … | Misleading claim / 误导: …`
+
+This is an optional single-reader procedure, not an executed comparison, validated measurement, or evidence of adoption. / 这是可选的个人试用方法，未实际运行，不作为效果或采用证据。
+
 ## Distribution route
 
 - Share the [experimental source folder](https://github.com/OakcoderX/awesome-agent-skills/tree/socratic-reasoning-lab-v0.1/socratic-reasoning-lab), not a main-branch URL where the variant is absent.
