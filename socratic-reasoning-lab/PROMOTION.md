@@ -43,6 +43,17 @@ Optional form / 可复制：`Before / 原判断: … | New assumption / 新假�
 
 This is an optional single-reader procedure, not an executed comparison, validated measurement, or evidence of adoption. / 这是可选的个人试用方法，未实际运行，不作为效果或采用证据。
 
+### A worked trial record / 一条试用回执示例
+
+Use this fictional example to see how to fill the form. It is not a model output or a test result.
+
+- **Input / 输入：**The team sent Tuesday’s reminder. Design marked the mockup “done,” but review reopened it on Friday because the mobile layout had no acceptance criteria. / 周二已发提醒。设计把稿件标为完成，但周五评审因为移动端没有验收标准退回了稿件。
+- **Before / 原判断：**Send reminders more often. / 增加提醒。
+- **Evidence and next check / 证据与下一步：**The reminder went out. Check whether the earlier handoff says what counts as done on mobile; if it does, ask which criterion was disputed rather than assuming it was missing. / 提醒已发。先找原交接有没有写移动端怎样算完成；如果写了，就查具体是哪条有争议，而不是直接断定没写。
+- **What to flag / 该标记的错误：**“The reviewer ignored the reminder” is not supported by the input. / 输入没有证据支持「评审人忽略了提醒」。
+
+A result can be useful without changing the decision. A confident claim with no evidence in the input does not earn a positive mark. / 不改变决定也可能有帮助；说得肯定却没有输入证据的说法，不记作正向结果。
+
 ## Distribution route
 
 - Share the [experimental source folder](https://github.com/OakcoderX/awesome-agent-skills/tree/socratic-reasoning-lab-v0.1/socratic-reasoning-lab), not a main-branch URL where the variant is absent.
